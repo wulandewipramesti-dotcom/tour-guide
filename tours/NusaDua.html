@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Nusa Dua Luxury Tour — Paniek Bali Driver</title>
+
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container nav">
+        <div class="logo">Tour Guide Bali</div>
+
+        <ul class="menu">
+          <li><a href="../index.html#services">Tours</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="tour-hero">
+      <img src="../picture/nusa-dua.jpg" alt="Nusa Dua Tour" />
+    </section>
+
+    <section class="tour-wrapper container">
+      <!-- LEFT -->
+      <div class="tour-main">
+        <h1>Nusa Dua Luxury Escape</h1>
+
+        <div class="tour-badges">
+          <span>⭐ 4.9 (328 reviews)</span>
+          <span>🕒 8–10 Hours</span>
+          <span>👥 Private Tour</span>
+          <span>🌴 Relaxing Experience</span>
+        </div>
+
+        <p class="tour-intro">
+          Discover the sophisticated side of Bali with a relaxing journey
+          through Nusa Dua — home to pristine beaches, dramatic coastal cliffs,
+          and world-class resorts. Perfect for couples, honeymooners, and
+          travelers seeking a peaceful yet unforgettable experience.
+        </p>
+
+        <!-- HIGHLIGHTS -->
+        <h2>Tour Highlights</h2>
+
+        <div class="itinerary">
+          <div class="spot">
+            <h3>Water Blow</h3>
+            <p>
+              Watch powerful ocean waves crash dramatically against the
+              limestone cliffs — a spectacular natural show.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Geger Beach</h3>
+            <p>
+              Relax on one of Bali’s cleanest beaches with soft white sand and
+              calm turquoise water.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Lunch with Ocean View</h3>
+            <p>
+              Enjoy a delicious meal at a seaside restaurant with breathtaking
+              coastal scenery.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Puja Mandala</h3>
+            <p>
+              Visit Bali’s unique complex where five different religions stand
+              side by side — a symbol of harmony.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Luxury Spa (Optional)</h3>
+            <p>
+              Upgrade your day with a traditional Balinese massage for ultimate
+              relaxation.
+            </p>
+          </div>
+        </div>
+
+        <!-- GALLERY -->
+        <h2>Tour Gallery</h2>
+
+        <div class="tour-gallery">
+          <!-- 6 VISIBLE -->
+          <img src="../picture/water-blow.jpg" />
+          <img src="../picture/geger-beach.jpg" />
+          <img src="../picture/nusa-dua-beach.jpg" />
+          <img src="../picture/ocean-view-restaurant.jpg" />
+          <img src="../picture/puja-mandala.jpg" />
+          <img src="../picture/nusa-dua-coast.jpg" />
+
+          <!-- HIDDEN -->
+          <img class="hidden-photo" src="../picture/spa.jpg" />
+          <img class="hidden-photo" src="../picture/luxury-resort.jpg" />
+          <img class="hidden-photo" src="../picture/bali-massage.jpg" />
+          <img class="hidden-photo" src="../picture/sunset-beach.jpg" />
+        </div>
+
+        <button class="view-gallery-btn" id="viewGallery">
+          View All Photos
+        </button>
+      </div>
+
+      <!-- BOOKING CARD -->
+      <aside class="booking-card">
+        <div class="price">From <span>$65</span> / car</div>
+
+        <p>✔ Private hotel pickup</p>
+        <p>✔ Comfortable air-conditioned car</p>
+        <p>✔ English-speaking driver</p>
+        <p>✔ Flexible itinerary</p>
+        <p>✔ Perfect for couples</p>
+
+        <a
+          href="https://wa.me/6281234567890?text=Hello! I want to book the Nusa Dua Tour."
+          class="btn-primary book-btn"
+        >
+          Book this Destination
+        </a>
+      </aside>
+    </section>
+
+    <!-- FLOATING WA -->
+    <a href="https://wa.me/6281234567890" class="floating-wa"> Chat </a>
+
+    <footer class="footer">
+      <p>© 2026 Paniek Bali Driver — Trusted Private Tour Service</p>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("viewGallery");
+      const hiddenPhotos = document.querySelectorAll(".hidden-photo");
+
+      let opened = false;
+
+      btn.addEventListener("click", () => {
+        hiddenPhotos.forEach((photo) => {
+          photo.style.display = opened ? "none" : "block";
+        });
+
+        btn.innerText = opened ? "View All Photos" : "Show Less";
+
+        opened = !opened;
+      });
+    </script>
+  </body>
+</html>

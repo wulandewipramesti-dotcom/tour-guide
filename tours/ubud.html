@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Ubud Private Tour — Paniek Bali Driver</title>
+
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container nav">
+        <div class="logo">Tour Guide Bali</div>
+
+        <ul class="menu">
+          <li><a href="../index.html#services">Tours</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="tour-hero">
+      <img src="../picture/uubud.jpg" alt="Ubud Tour" />
+    </section>
+
+    <section class="tour-wrapper container">
+      <!-- LEFT -->
+      <div class="tour-main">
+        <h1>Best of Ubud Private Tour</h1>
+
+        <div class="tour-badges">
+          <span>⭐ 4.9 (240 reviews)</span>
+          <span>🕒 8–10 Hours</span>
+          <span>👥 Private Tour</span>
+          <span>🚗 Hotel Pickup</span>
+        </div>
+
+        <p class="tour-intro">
+          Discover the cultural heart of Bali with our most popular private
+          tour. Explore lush rice terraces, sacred temples, jungle swings, and
+          artisan villages — all at your own pace with a friendly local driver.
+        </p>
+
+        <!-- HIGHLIGHTS -->
+        <h2>Tour Highlights</h2>
+
+        <div class="itinerary">
+          <div class="spot">
+            <h3>Tegalalang Rice Terrace</h3>
+            <p>
+              Walk through Bali’s iconic green terraces and capture
+              unforgettable photos.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Monkey Forest</h3>
+            <p>
+              Visit a sacred sanctuary home to hundreds of playful long-tailed
+              macaques.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Tirta Empul Temple</h3>
+            <p>Experience a traditional Balinese water purification ritual.</p>
+          </div>
+
+          <div class="spot">
+            <h3>Ubud Art Market</h3>
+            <p>
+              Browse handmade crafts, textiles, and authentic Balinese
+              souvenirs.
+            </p>
+          </div>
+        </div>
+
+        <!-- GALLERY -->
+        <h2>Tour Gallery</h2>
+
+        <div class="tour-gallery">
+          <!-- VISIBLE (6) -->
+          <img src="../picture/ubud.jpg" />
+          <img src="../picture/tegalalang.jpg" />
+          <img src="../picture/monkeyforest.jpg" />
+          <img src="../picture/tirtaempul.jpg" />
+          <img src="../picture/ubud-market.jpg" />
+          <img src="../picture/jungle-swing.jpg" />
+
+          <!-- HIDDEN -->
+          <img class="hidden-photo" src="../picture/coffee-plantation.jpg" />
+          <img class="hidden-photo" src="../picture/waterfall.jpg" />
+          <img class="hidden-photo" src="../picture/guide1.jpg" />
+          <img class="hidden-photo" src="../picture/guide2.jpg" />
+        </div>
+
+        <button class="view-gallery-btn" id="viewGallery">
+          View All Photos
+        </button>
+      </div>
+
+      <!-- BOOKING CARD -->
+      <aside class="booking-card">
+        <div class="price">From <span>$45</span> / car</div>
+
+        <p>✔ Private driver</p>
+        <p>✔ Comfortable air-conditioned car</p>
+        <p>✔ Flexible stops</p>
+        <p>✔ Fuel included</p>
+
+        <a
+          href="https://wa.me/6281234567890?text=Hello! I want to book the Ubud Tour."
+          class="btn-primary book-btn"
+        >
+          Book this Destination
+        </a>
+      </aside>
+    </section>
+
+    <!-- FLOATING WA -->
+    <a href="https://wa.me/6281234567890" class="floating-wa"> Chat </a>
+
+    <footer class="footer">
+      <p>© 2026 Paniek Bali Driver — Trusted Private Tour Service</p>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("viewGallery");
+      const hiddenPhotos = document.querySelectorAll(".hidden-photo");
+
+      let opened = false;
+
+      btn.addEventListener("click", () => {
+        hiddenPhotos.forEach((photo) => {
+          photo.style.display = opened ? "none" : "block";
+        });
+
+        btn.innerText = opened ? "View All Photos" : "Show Less";
+
+        opened = !opened;
+      });
+    </script>
+  </body>
+</html>

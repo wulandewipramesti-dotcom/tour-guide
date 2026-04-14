@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Karangasem Hidden Gems Tour — Paniek Bali Driver</title>
+
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container nav">
+        <div class="logo">Tour Guide Bali</div>
+
+        <ul class="menu">
+          <li><a href="../index.html#services">Tours</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="tour-hero">
+      <img src="../picture/karangasem.jpg" alt="Karangasem Tour" />
+    </section>
+
+    <section class="tour-wrapper container">
+      <!-- LEFT -->
+      <div class="tour-main">
+        <h1>Karangasem Hidden Gems & Royal Heritage Tour</h1>
+
+        <div class="tour-badges">
+          <span>⭐ 4.9 (214 reviews)</span>
+          <span>🕒 9–11 Hours</span>
+          <span>👥 Private Tour</span>
+          <span>🚗 Hotel Pickup</span>
+        </div>
+
+        <p class="tour-intro">
+          Discover the untouched beauty of East Bali on a peaceful journey far
+          from the crowds. Explore royal water palaces, ancient temples, lush
+          valleys, and dramatic coastal views — perfect for travelers seeking
+          authentic culture and breathtaking scenery.
+        </p>
+
+        <!-- HIGHLIGHTS -->
+        <h2>Tour Highlights</h2>
+
+        <div class="itinerary">
+          <div class="spot">
+            <h3>Lempuyang Temple (Gate of Heaven)</h3>
+            <p>
+              Capture Bali’s most iconic photo with Mount Agung rising behind
+              the famous split gate.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Tirta Gangga Water Palace</h3>
+            <p>
+              Walk across elegant stepping stones surrounded by koi ponds and
+              royal gardens.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Taman Ujung Royal Palace</h3>
+            <p>
+              Admire a unique blend of Balinese and European architecture
+              overlooking the sea.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Virgin Beach</h3>
+            <p>
+              Relax on a quiet white-sand beach — one of Bali’s best hidden
+              coastal escapes.
+            </p>
+          </div>
+        </div>
+
+        <!-- GALLERY -->
+        <h2>Tour Gallery</h2>
+
+        <div class="tour-gallery">
+          <!-- 6 VISIBLE -->
+          <img src="../picture/lempuyang.jpg" />
+          <img src="../picture/tirta-gangga.jpg" />
+          <img src="../picture/taman-ujung.jpg" />
+          <img src="../picture/virgin-beach.jpg" />
+          <img src="../picture/mount-agung.jpg" />
+          <img src="../picture/east-bali.jpg" />
+
+          <!-- HIDDEN -->
+          <img class="hidden-photo" src="../picture/rice-field-east.jpg" />
+          <img class="hidden-photo" src="../picture/bali-temple.jpg" />
+          <img class="hidden-photo" src="../picture/guide1.jpg" />
+          <img class="hidden-photo" src="../picture/guide3.jpg" />
+        </div>
+
+        <button class="view-gallery-btn" id="viewGallery">
+          View All Photos
+        </button>
+      </div>
+
+      <!-- BOOKING CARD -->
+      <aside class="booking-card">
+        <div class="price">From <span>$60</span> / car</div>
+
+        <p>✔ Private driver</p>
+        <p>✔ Comfortable air-conditioned car</p>
+        <p>✔ Flexible stops</p>
+        <p>✔ Fuel included</p>
+
+        <a
+          href="https://wa.me/6281234567890?text=Hello! I want to book the Karangasem Tour."
+          class="btn-primary book-btn"
+        >
+          Book this Destination
+        </a>
+      </aside>
+    </section>
+
+    <!-- FLOATING WA -->
+    <a href="https://wa.me/6281234567890" class="floating-wa"> Chat </a>
+
+    <footer class="footer">
+      <p>© 2026 Paniek Bali Driver — Trusted Private Tour Service</p>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("viewGallery");
+      const hiddenPhotos = document.querySelectorAll(".hidden-photo");
+
+      let opened = false;
+
+      btn.addEventListener("click", () => {
+        hiddenPhotos.forEach((photo) => {
+          photo.style.display = opened ? "none" : "block";
+        });
+
+        btn.innerText = opened ? "View All Photos" : "Show Less";
+
+        opened = !opened;
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kuta Beach Tour — Private Bali Driver</title>
+
+    <link rel="stylesheet" href="../style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container nav">
+        <div class="logo">Tour Guide Bali</div>
+
+        <ul class="menu">
+          <li><a href="../index.html#services">Tours</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="tour-hero">
+      <img src="../picture/kuta.jpg" alt="Kuta Beach Tour" />
+    </section>
+
+    <section class="tour-wrapper container">
+      <!-- LEFT -->
+      <div class="tour-main">
+        <h1>Kuta Beach & Sunset Private Tour</h1>
+
+        <div class="tour-badges">
+          <span>⭐ 4.8 (186 reviews)</span>
+          <span>🕒 8–10 Hours</span>
+          <span>👥 Private Tour</span>
+          <span>🚗 Hotel Pickup</span>
+        </div>
+
+        <p class="tour-intro">
+          Enjoy Bali’s most famous beach destination with a relaxed private
+          journey. From golden sands and surf culture to vibrant shopping
+          streets and unforgettable sunsets — Kuta offers the perfect mix of
+          leisure and excitement.
+        </p>
+
+        <!-- HIGHLIGHTS -->
+        <h2>Tour Highlights</h2>
+
+        <div class="itinerary">
+          <div class="spot">
+            <h3>Kuta Beach</h3>
+            <p>
+              Relax on Bali’s legendary shoreline, perfect for sunbathing or
+              learning how to surf.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Beachwalk Shopping Center</h3>
+            <p>
+              Discover modern boutiques, international brands, and ocean-view
+              cafes.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Legian Street</h3>
+            <p>
+              Explore one of Bali’s liveliest areas filled with local shops and
+              entertainment.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Sunset Experience</h3>
+            <p>
+              End your day with a breathtaking sunset over the Indian Ocean.
+            </p>
+          </div>
+        </div>
+
+        <!-- GALLERY -->
+        <h2>Tour Gallery</h2>
+
+        <div class="tour-gallery">
+          <!-- VISIBLE -->
+          <img src="../picture/kuta.jpg" />
+          <img src="../picture/beachwalk.jpg" />
+          <img src="../picture/jimbaran.jpg" />
+          <img src="../picture/nusa dua.jpg" />
+          <img src="../picture/uluwatu.jpg" />
+          <img src="../picture/kintamani.jpg" />
+
+          <!-- HIDDEN -->
+          <img class="hidden-photo" src="../picture/karangasem.jpg" />
+          <img class="hidden-photo" src="../picture/nusa-penida.jpg" />
+          <img class="hidden-photo" src="../picture/guide1.jpg" />
+          <img class="hidden-photo" src="../picture/guide2.jpg" />
+        </div>
+
+        <button class="view-gallery-btn" id="viewGallery">
+          View All Photos
+        </button>
+      </div>
+ 
+      <!-- BOOKING CARD -->
+     <aside class="booking-card">
+
+  <div class="price">
+    From <span>$40</span> / car
+  </div>
+
+  <p style="font-weight:600; margin-bottom:10px;">
+    ⭐ Top Rated Private Tour
+  </p>
+
+  <p>✔ Friendly English-speaking driver</p>
+  <p>✔ Comfortable air-conditioned vehicle</p>
+  <p>✔ Flexible itinerary</p>
+  <p>✔ Fuel & parking included</p>
+  <p>✔ Hotel pickup & drop-off</p>
+
+  <p style="margin-top:15px; color:#666; font-size:.9rem;">
+    🔥 Limited availability — Book early to secure your date.
+  </p>
+
+  <a
+    href="https://wa.me/6281234567890?text=Hello! I want to book the Kuta Tour."
+    class="btn-primary book-btn"
+  >
+    Check Availability
+  </a>
+  <p style="margin-top:10px; font-size:.8rem; color:#777;">
+✔ No payment required now
+</p>
+
+<!-- EXPLORE AREA -->
+<div class="area-links-outside">
+
+  <h3>Explore Kuta Area</h3>
+
+  <div class="area-grid">
+
+    <a href="../areas/kuta/hotel.html" class="area-box">Hotels</a>
+    <a href="../kuta-beaches.html" class="area-box">Beaches</a>
+    <a href="../kuta-shopping.html" class="area-box">Shopping</a>
+    <a href="../kuta-restaurants.html" class="area-box">Restaurants</a>
+
+  </div>
+
+</div>
+
+</aside>
+
+    </section>
+
+    <footer class="footer">
+      <p>© 2026 Tour Guide — Trusted Private Tour Service</p>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("viewGallery");
+      const hiddenPhotos = document.querySelectorAll(".hidden-photo");
+
+      let opened = false;
+
+      btn.addEventListener("click", () => {
+        hiddenPhotos.forEach((photo) => {
+          photo.style.display = opened ? "none" : "block";
+        });
+
+        btn.innerText = opened ? "View All Photos" : "Show Less";
+
+        opened = !opened;
+      });
+    </script>
+  </body>
+</html>

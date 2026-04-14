@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Uluwatu Cliff & Sunset Tour — Paniek Bali Driver</title>
+
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container nav">
+        <div class="logo">Tour Guide Bali</div>
+
+        <ul class="menu">
+          <li><a href="../index.html#services">Tours</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="tour-hero">
+      <img src="../picture/uluwatu.jpg" alt="Uluwatu Tour" />
+    </section>
+
+    <section class="tour-wrapper container">
+      <!-- LEFT -->
+      <div class="tour-main">
+        <h1>Uluwatu Cliffside & Sunset Private Tour</h1>
+
+        <div class="tour-badges">
+          <span>⭐ 4.9 (230 reviews)</span>
+          <span>🕒 6–8 Hours</span>
+          <span>👥 Private Tour</span>
+          <span>🚗 Hotel Pickup</span>
+        </div>
+
+        <p class="tour-intro">
+          Discover Bali’s most breathtaking coastal views on this unforgettable
+          journey. Towering limestone cliffs, sacred temples, and glowing
+          sunsets create the perfect experience for travelers seeking both
+          beauty and culture.
+        </p>
+
+        <!-- HIGHLIGHTS -->
+        <h2>Tour Highlights</h2>
+
+        <div class="itinerary">
+          <div class="spot">
+            <h3>Uluwatu Temple</h3>
+            <p>
+              Explore a legendary temple dramatically perched 70 meters above
+              the ocean.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Karang Boma Cliff</h3>
+            <p>
+              Capture stunning panoramic photos from one of Bali’s best hidden
+              viewpoints.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Kecak Fire Dance</h3>
+            <p>
+              Witness a hypnotic sunset performance telling ancient Balinese
+              stories.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Sunset Dinner Options</h3>
+            <p>
+              End your day with a romantic dinner overlooking the ocean or at
+              Jimbaran Bay.
+            </p>
+          </div>
+        </div>
+
+        <!-- GALLERY -->
+        <h2>Tour Gallery</h2>
+
+        <div class="tour-gallery">
+          <!-- 6 VISIBLE -->
+          <img src="../picture/uluwatu.jpg" />
+          <img src="../picture/uluwatu-temple.jpg" />
+          <img src="../picture/cliff-view.jpg" />
+          <img src="../picture/kecak.jpg" />
+          <img src="../picture/sunset-uluwatu.jpg" />
+          <img src="../picture/beach-club.jpg" />
+
+          <!-- HIDDEN -->
+          <img class="hidden-photo" src="../picture/karang-boma.jpg" />
+          <img class="hidden-photo" src="../picture/ocean-view.jpg" />
+          <img class="hidden-photo" src="../picture/guide1.jpg" />
+          <img class="hidden-photo" src="../picture/guide2.jpg" />
+        </div>
+
+        <button class="view-gallery-btn" id="viewGallery">
+          View All Photos
+        </button>
+      </div>
+
+      <!-- BOOKING CARD -->
+      <aside class="booking-card">
+        <div class="price">From <span>$55</span> / car</div>
+
+        <p>✔ Private driver</p>
+        <p>✔ Comfortable air-conditioned car</p>
+        <p>✔ Flexible stops</p>
+        <p>✔ Fuel included</p>
+
+        <a
+          href="https://wa.me/6281234567890?text=Hello! I want to book the Uluwatu Tour."
+          class="btn-primary book-btn"
+        >
+          Book this Destination
+        </a>
+      </aside>
+    </section>
+
+    <!-- FLOATING WA -->
+    <a href="https://wa.me/6281234567890" class="floating-wa"> Chat </a>
+
+    <footer class="footer">
+      <p>© 2026 Paniek Bali Driver — Trusted Private Tour Service</p>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("viewGallery");
+      const hiddenPhotos = document.querySelectorAll(".hidden-photo");
+
+      let opened = false;
+
+      btn.addEventListener("click", () => {
+        hiddenPhotos.forEach((photo) => {
+          photo.style.display = opened ? "none" : "block";
+        });
+
+        btn.innerText = opened ? "View All Photos" : "Show Less";
+
+        opened = !opened;
+      });
+    </script>
+  </body>
+</html>

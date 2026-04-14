@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kintamani Volcano View Tour — Paniek Bali Driver</title>
+
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container nav">
+        <div class="logo">Tour Guide Bali</div>
+
+        <ul class="menu">
+          <li><a href="../index.html#services">Tours</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="tour-hero">
+      <img src="../picture/kintamani.jpg" alt="Kintamani Tour" />
+    </section>
+
+    <section class="tour-wrapper container">
+      <!-- LEFT -->
+      <div class="tour-main">
+        <h1>Kintamani Volcano & Scenic Nature Private Tour</h1>
+
+        <div class="tour-badges">
+          <span>⭐ 4.9 (320 reviews)</span>
+          <span>🕒 8–10 Hours</span>
+          <span>👥 Private Tour</span>
+          <span>🚗 Hotel Pickup</span>
+        </div>
+
+        <p class="tour-intro">
+          Escape the crowds and journey into Bali’s breathtaking highlands.
+          Experience dramatic volcano views, peaceful lakes, lush jungles, and
+          traditional villages — perfect for travelers seeking nature, culture,
+          and unforgettable landscapes.
+        </p>
+
+        <!-- HIGHLIGHTS -->
+        <h2>Tour Highlights</h2>
+
+        <div class="itinerary">
+          <div class="spot">
+            <h3>Mount Batur Viewpoint</h3>
+            <p>
+              Witness one of Bali’s most iconic panoramas overlooking the active
+              volcano and Lake Batur.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Tegallalang Rice Terraces</h3>
+            <p>
+              Walk through world-famous emerald rice fields and capture stunning
+              photos.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Coffee Plantation</h3>
+            <p>
+              Taste locally grown coffee and learn about Bali’s traditional
+              roasting process.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Tirta Empul Temple</h3>
+            <p>
+              Visit a sacred water temple known for its spiritual purification
+              ritual.
+            </p>
+          </div>
+        </div>
+
+        <!-- GALLERY -->
+        <h2>Tour Gallery</h2>
+
+        <div class="tour-gallery">
+          <!-- 6 VISIBLE -->
+          <img src="../picture/kintamani.jpg" />
+          <img src="../picture/mount-batur.jpg" />
+          <img src="../picture/lake-batur.jpg" />
+          <img src="../picture/rice-terrace.jpg" />
+          <img src="../picture/coffee.jpg" />
+          <img src="../picture/tirta-empul.jpg" />
+
+          <!-- HIDDEN -->
+          <img class="hidden-photo" src="../picture/batur-sunrise.jpg" />
+          <img class="hidden-photo" src="../picture/jungle-view.jpg" />
+          <img class="hidden-photo" src="../picture/guide1.jpg" />
+          <img class="hidden-photo" src="../picture/guide2.jpg" />
+        </div>
+
+        <button class="view-gallery-btn" id="viewGallery">
+          View All Photos
+        </button>
+      </div>
+
+      <!-- BOOKING CARD -->
+      <aside class="booking-card">
+        <div class="price">From <span>$50</span> / car</div>
+
+        <p>✔ Private driver</p>
+        <p>✔ Comfortable air-conditioned car</p>
+        <p>✔ Flexible stops</p>
+        <p>✔ Fuel included</p>
+
+        <a
+          href="https://wa.me/6281234567890?text=Hello! I want to book the Kintamani Tour."
+          class="btn-primary book-btn"
+        >
+          Book this Destination
+        </a>
+      </aside>
+    </section>
+
+    <!-- FLOATING WA -->
+    <a href="https://wa.me/6281234567890" class="floating-wa"> Chat </a>
+
+    <footer class="footer">
+      <p>© 2026 Paniek Bali Driver — Trusted Private Tour Service</p>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("viewGallery");
+      const hiddenPhotos = document.querySelectorAll(".hidden-photo");
+
+      let opened = false;
+
+      btn.addEventListener("click", () => {
+        hiddenPhotos.forEach((photo) => {
+          photo.style.display = opened ? "none" : "block";
+        });
+
+        btn.innerText = opened ? "View All Photos" : "Show Less";
+
+        opened = !opened;
+      });
+    </script>
+  </body>
+</html>

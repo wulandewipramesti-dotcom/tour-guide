@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Beachwalk Shopping Tour — Paniek Bali Driver</title>
+
+    <link rel="stylesheet" href="../style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container nav">
+        <div class="logo">Tour Guide Bali</div>
+
+        <ul class="menu">
+          <li><a href="../index.html#services">Tours</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="tour-hero">
+      <img src="../picture/beachwalk.jpg" alt="Beachwalk Shopping Center" />
+    </section>
+
+    <section class="tour-wrapper container">
+      <!-- LEFT -->
+      <div class="tour-main">
+        <h1>Beachwalk Shopping & Sunset Experience</h1>
+
+        <div class="tour-badges">
+          <span>⭐ 4.8 (210 reviews)</span>
+          <span>🕒 6–8 Hours</span>
+          <span>👥 Private Tour</span>
+          <span>🛍️ Relaxing Day</span>
+        </div>
+
+        <p class="tour-intro">
+          Enjoy a stress-free day in Bali combining modern shopping, beachfront
+          dining, and a beautiful sunset. Perfect for travelers who prefer a
+          relaxed itinerary without long drives — ideal for families, couples,
+          or your final day before departure.
+        </p>
+
+        <!-- HIGHLIGHTS -->
+        <h2>Tour Highlights</h2>
+
+        <div class="itinerary">
+          <div class="spot">
+            <h3>Beachwalk Shopping Center</h3>
+            <p>
+              Explore one of Bali’s most stylish malls featuring international
+              brands, local boutiques, and open-air architecture.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Beachfront Lunch</h3>
+            <p>
+              Dine at a seaside restaurant while enjoying ocean views and fresh
+              tropical air.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Kuta Beach Walk</h3>
+            <p>
+              Take a relaxing stroll along the iconic shoreline just steps away
+              from the mall.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Sunset Coffee or Cocktail</h3>
+            <p>
+              Unwind with your favorite drink as the sky turns golden over the
+              Indian Ocean.
+            </p>
+          </div>
+
+          <div class="spot">
+            <h3>Souvenir Stop (Optional)</h3>
+            <p>
+              Pick up last-minute gifts and authentic Balinese souvenirs before
+              heading home.
+            </p>
+          </div>
+        </div>
+
+        <!-- GALLERY -->
+        <h2>Tour Gallery</h2>
+
+        <div class="tour-gallery">
+          <!-- 6 VISIBLE -->
+          <img src="../picture/beachwalk.jpg" />
+          <img src="../picture/beachwalk-mall.jpg" />
+          <img src="../picture/kuta-beach.jpg" />
+          <img src="../picture/beachfront-dining.jpg" />
+          <img src="../picture/shopping-bali.jpg" />
+          <img src="../picture/kuta-sunset.jpg" />
+
+          <!-- HIDDEN -->
+          <img class="hidden-photo" src="../picture/cocktail-sunset.jpg" />
+          <img class="hidden-photo" src="../picture/souvenir-shop.jpg" />
+          <img class="hidden-photo" src="../picture/bali-mall-night.jpg" />
+          <img class="hidden-photo" src="../picture/family-shopping.jpg" />
+        </div>
+
+        <button class="view-gallery-btn" id="viewGallery">
+          View All Photos
+        </button>
+      </div>
+
+      <!-- BOOKING CARD -->
+      <aside class="booking-card">
+        <div class="price">From <span>$45</span> / car</div>
+
+        <p>✔ Private hotel pickup</p>
+        <p>✔ Comfortable air-conditioned car</p>
+        <p>✔ Flexible timing</p>
+        <p>✔ No rushing</p>
+        <p>✔ Perfect for last-day trips</p>
+
+        <a
+          href="https://wa.me/6281234567890?text=Hello! I want to book the Beachwalk Shopping Tour."
+          class="btn-primary book-btn"
+        >
+          Book this Destination
+        </a>
+      </aside>
+    </section>
+
+    <!-- FLOATING WA -->
+    <a href="https://wa.me/6281234567890" class="floating-wa"> Chat </a>
+
+    <footer class="footer">
+      <p>© 2026 Paniek Bali Driver — Trusted Private Tour Service</p>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("viewGallery");
+      const hiddenPhotos = document.querySelectorAll(".hidden-photo");
+
+      let opened = false;
+
+      btn.addEventListener("click", () => {
+        hiddenPhotos.forEach((photo) => {
+          photo.style.display = opened ? "none" : "block";
+        });
+
+        btn.innerText = opened ? "View All Photos" : "Show Less";
+
+        opened = !opened;
+      });
+    </script>
+  </body>
+</html>
