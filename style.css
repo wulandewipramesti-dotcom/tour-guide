@@ -249,11 +249,11 @@ text-decoration:none;
 }
 
 .guide-card img{
-position:absolute;
+position:relative;
 width:100%;
 height:100%;
 object-fit:cover;
-object-position:center top;
+object-position:0em;
 }
 
 .guide-card::after{
