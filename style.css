@@ -1,5 +1,5 @@
 /* =====================================================
-GLOBAL SETTINGS
+GLOBAL
 ===================================================== */
 
 :root{
@@ -8,18 +8,23 @@ GLOBAL SETTINGS
 --light:#ffffff;
 }
 
-body{
+*{
 margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
 font-family:'Poppins',sans-serif;
 background:#fafafa;
 color:#333;
+line-height:1.6;
 }
 
 .container{
 width:92%;
-max-width:1300px;
+max-width:1200px;
 margin:auto;
-position:relative;
 }
 
 
@@ -28,11 +33,12 @@ HEADER
 ===================================================== */
 
 .header{
-background:#fafafa;
+background:white;
 padding:1rem 0;
 position:sticky;
 top:0;
-z-index:10;
+z-index:1000;
+box-shadow:0 4px 15px rgba(0,0,0,.05);
 }
 
 .nav{
@@ -43,14 +49,12 @@ align-items:center;
 
 .logo{
 color:var(--primary);
-font-size:1.4rem;
-font-weight:600;
+font-weight:700;
+font-size:1.5rem;
 }
 
 
-/* =====================================================
-NAVIGATION MENU
-===================================================== */
+/* MENU */
 
 .menu{
 list-style:none;
@@ -59,21 +63,23 @@ gap:1.5rem;
 }
 
 .menu a{
-color:var(--primary);
 text-decoration:none;
-font-weight:400;
+color:#333;
+font-weight:500;
+}
+
+.menu a:hover{
+color:var(--primary);
 }
 
 
-/* =====================================================
-HAMBURGER MENU
-===================================================== */
+/* HAMBURGER */
 
 .hamburger{
 display:none;
 flex-direction:column;
-cursor:pointer;
 gap:5px;
+cursor:pointer;
 }
 
 .hamburger span{
@@ -85,16 +91,16 @@ border-radius:3px;
 
 
 /* =====================================================
-HERO SECTION
+HERO
 ===================================================== */
 
 .hero{
-background:url("gambar/hero.jpg") center/cover no-repeat;
-height:85vh;
+background:url("picture/sunset.jpg") center/cover no-repeat;
+height:90vh;
 display:flex;
 align-items:center;
 text-align:center;
-color:#fafafa;
+color:white;
 position:relative;
 }
 
@@ -102,7 +108,7 @@ position:relative;
 content:"";
 position:absolute;
 inset:0;
-background:rgba(0,0,0,0.4);
+background:rgba(0,0,0,.5);
 }
 
 .hero-content{
@@ -110,50 +116,53 @@ position:relative;
 z-index:2;
 }
 
-h1{
-font-size:2.8rem;
-font-weight:700;
+.hero h1{
+font-size:3rem;
+margin-bottom:10px;
 }
 
 .btn-primary{
 background:var(--primary);
-padding:.9rem 1.8rem;
-border-radius:6px;
 color:white;
+padding:.9rem 1.8rem;
+border-radius:8px;
 text-decoration:none;
-margin-top:1rem;
 display:inline-block;
+margin-top:15px;
+font-weight:600;
 }
 
 
 /* =====================================================
-TRUST / COUNTER SECTION
+TRUST
 ===================================================== */
+
+.trust{
+padding:70px 0;
+}
 
 .trust-grid{
 display:grid;
 grid-template-columns:repeat(4,1fr);
 gap:20px;
-padding:60px 0;
-text-align:center;
 }
 
 .trust-item{
 background:white;
-padding:30px;
+padding:25px;
 border-radius:12px;
-box-shadow:0 5px 15px rgba(0,0,0,0.08);
+text-align:center;
+box-shadow:0 6px 20px rgba(0,0,0,.08);
 }
 
 .trust-item h3{
 color:var(--primary);
 font-size:2rem;
-margin-bottom:5px;
 }
 
 
 /* =====================================================
-ABOUT SECTION
+ABOUT
 ===================================================== */
 
 .about{
@@ -161,9 +170,15 @@ padding:70px 0;
 text-align:center;
 }
 
+.about p{
+max-width:700px;
+margin:auto;
+margin-top:10px;
+}
+
 
 /* =====================================================
-TOUR PACKAGES
+TOURS GRID
 ===================================================== */
 
 .services{
@@ -171,41 +186,32 @@ padding:70px 0;
 text-align:center;
 }
 
-.services h2{
-margin-bottom:40px;
-}
-
 .tour-grid{
 display:grid;
 grid-template-columns:repeat(3,1fr);
-gap:30px;
+gap:25px;
+margin-top:40px;
 }
 
 .tour-card{
-display:block;
-background:#fff;
-border-radius:14px;
+background:white;
+border-radius:16px;
 overflow:hidden;
 text-decoration:none;
 color:#333;
-box-shadow:0 6px 25px rgba(0,0,0,0.08);
-transition:all .3s ease;
+box-shadow:0 8px 30px rgba(0,0,0,.08);
+transition:.3s;
 }
 
 .tour-card:hover{
-transform:translateY(-10px);
-box-shadow:0 12px 35px rgba(0,0,0,0.15);
+transform:translateY(-8px);
+box-shadow:0 20px 45px rgba(0,0,0,.12);
 }
 
 .tour-card img{
 width:100%;
-height:240px;
+height:220px;
 object-fit:cover;
-transition:transform .4s ease;
-}
-
-.tour-card:hover img{
-transform:scale(1.08);
 }
 
 .tour-info{
@@ -213,75 +219,342 @@ padding:20px;
 }
 
 .tour-info h3{
-margin:0 0 8px;
-font-size:1.2rem;
-color:#222;
-}
-
-.tour-info p{
-font-size:.95rem;
-color:#666;
+margin-bottom:8px;
 }
 
 
 /* =====================================================
-GUEST GALLERY
+GUIDES HOME
 ===================================================== */
 
-.gallery{
-padding:70px 0;
+.guides{
+padding:80px 0;
 text-align:center;
 }
 
-.gallery-grid{
+.guide-grid{
 display:grid;
 grid-template-columns:repeat(3,1fr);
-grid-auto-rows:220px;
-gap:20px;
+gap:30px;
 margin-top:40px;
 }
 
-.gallery-item{
+.guide-card{
 position:relative;
+height:420px;
+border-radius:18px;
 overflow:hidden;
-border-radius:12px;
-cursor:pointer;
+color:white;
+text-decoration:none;
 }
 
-.gallery-item img{
+.guide-card img{
+position:absolute;
 width:100%;
 height:100%;
 object-fit:cover;
-transition:transform .6s ease;
+object-position:center top;
 }
 
-.gallery-item:hover img{
-transform:scale(1.12);
-}
-
-.gallery-overlay{
+.guide-card::after{
+content:"";
 position:absolute;
-bottom:0;
-left:0;
-right:0;
-background:linear-gradient(to top, rgba(0,0,0,.7), transparent);
-color:white;
+inset:0;
+background:linear-gradient(to top,rgba(0,0,0,.7),transparent);
+}
+
+.guide-info{
+position:absolute;
+bottom:20px;
+left:20px;
+z-index:2;
+text-align:left;
+}
+
+.badge{
+background:var(--primary);
+padding:5px 10px;
+border-radius:20px;
+font-size:.75rem;
+}
+
+.rating{
+color:#ffd700;
+margin-top:5px;
+}
+
+
+/* =====================================================
+GUIDE PROFILE PAGE
+===================================================== */
+
+.guide-profile{
+padding:70px 0;
+}
+
+.profile-wrapper{
+display:flex;
+align-items:center;
+gap:60px;
+}
+
+.profile-img{
+width:260px;
+height:260px;
+border-radius:50%;
+object-fit:cover;
+box-shadow:0 12px 35px rgba(0,0,0,.15);
+}
+
+.profile-info h1{
+font-size:2.3rem;
+margin-bottom:10px;
+}
+
+.experience{
+color:var(--primary);
+font-weight:600;
+margin-bottom:10px;
+}
+
+.profile-info p{
+max-width:500px;
+margin-bottom:20px;
+}
+
+
+/* =====================================================
+PACKAGE SECTION
+===================================================== */
+
+.package-wrapper{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:50px;
+margin-top:50px;
+}
+
+.package-grid{
+display:grid;
+gap:20px;
+margin-top:20px;
+}
+
+.package-card{
+background:white;
+padding:25px;
+border-radius:16px;
+border:1px solid #eee;
+box-shadow:0 8px 25px rgba(0,0,0,.05);
+}
+
+.package-card .price{
+color:var(--primary);
+font-size:1.8rem;
+font-weight:700;
+margin:8px 0;
+}
+
+.highlight{
+border:2px solid var(--primary);
+}
+
+.details-card{
+background:white;
+padding:25px;
+border-radius:16px;
+box-shadow:0 8px 25px rgba(0,0,0,.06);
+}
+
+.details-card ul{
+list-style:none;
+display:grid;
+gap:12px;
+}
+
+
+/* =====================================================
+CONTACT GUIDE
+===================================================== */
+
+.guide-contact{
+margin-top:20px;
+background:white;
 padding:20px;
-opacity:0;
-transition:.4s;
+border-radius:16px;
+box-shadow:0 6px 20px rgba(0,0,0,.05);
+}
+
+.guide-contact-icons{
+display:flex;
+gap:12px;
+margin-top:10px;
+}
+
+.contact-icon{
+flex:1;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+padding:12px;
+border-radius:10px;
+text-decoration:none;
+color:white;
 font-weight:600;
 }
 
-.gallery-item:hover .gallery-overlay{
-opacity:1;
+.contact-icon img{
+width:20px;
 }
 
-.gallery-item.big{
-grid-row:span 2;
+.contact-icon.wa{
+background:#25D366;
 }
 
-.gallery-item.wide{
-grid-column:span 2;
+.contact-icon.ig{
+background:linear-gradient(135deg,#fd5949,#d6249f);
+}
+
+.contact-icon.fb{
+background:#1877F2;
+}
+
+
+/* =====================================================
+TOUR GALLERY
+===================================================== */
+
+.tour-gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+margin-top:20px;
+}
+
+.tour-gallery img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:12px;
+}
+
+.view-gallery-btn{
+margin-top:15px;
+border:none;
+background:none;
+color:var(--primary);
+font-weight:600;
+cursor:pointer;
+}
+
+
+/* =====================================================
+TOUR HERO
+===================================================== */
+
+.tour-hero img{
+width:100%;
+height:55vh;
+object-fit:cover;
+display:block;
+}
+
+
+/* =====================================================
+TOUR LAYOUT
+===================================================== */
+
+.tour-wrapper{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:50px;
+margin-top:50px;
+align-items:start;
+}
+
+.tour-main h1{
+font-size:2.4rem;
+margin-bottom:10px;
+}
+
+
+/* =====================================================
+BADGES
+===================================================== */
+
+.tour-badges{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin:15px 0;
+}
+
+.tour-badges span{
+background:#fff3ea;
+color:var(--primary);
+padding:6px 12px;
+border-radius:20px;
+font-size:.85rem;
+font-weight:600;
+}
+
+
+/* =====================================================
+INTRO TEXT
+===================================================== */
+
+.tour-intro{
+margin-bottom:30px;
+line-height:1.7;
+max-width:700px;
+}
+
+
+/* =====================================================
+HIGHLIGHTS
+===================================================== */
+
+.itinerary{
+display:grid;
+gap:15px;
+margin-top:15px;
+}
+
+.spot{
+background:white;
+padding:18px;
+border-radius:14px;
+box-shadow:0 6px 20px rgba(0,0,0,.06);
+}
+
+.spot h3{
+margin-bottom:6px;
+}
+
+
+/* =====================================================
+GALLERY
+===================================================== */
+
+.tour-gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+margin-top:20px;
+}
+
+.tour-gallery img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+}
+
+.tour-gallery img:hover{
+transform:scale(1.05);
 }
 
 .hidden-photo{
@@ -289,122 +562,113 @@ display:none;
 }
 
 .view-gallery-btn{
-margin-top:35px;
+margin-top:18px;
+border:none;
+background:none;
 color:var(--primary);
 font-weight:600;
 cursor:pointer;
-display:inline-block;
-}
-
-.view-gallery-btn:hover{
-text-decoration:underline;
+font-size:1rem;
 }
 
 
 /* =====================================================
-WHY CHOOSE SECTION
+BOOKING CARD
 ===================================================== */
 
-.why{
-padding:80px 0;
+.booking-card{
+position:sticky;
+top:110px;
+background:white;
+padding:25px;
+border-radius:18px;
+box-shadow:0 10px 40px rgba(0,0,0,.08);
 }
 
-.why h2{
+.price{
+font-size:1rem;
+margin-bottom:15px;
+}
+
+.price span{
+font-size:2rem;
+font-weight:700;
+color:var(--primary);
+}
+
+.book-btn{
+display:block;
+width:100%;
 text-align:center;
-margin-bottom:70px;
-}
-
-.why-row{
-display:grid;
-grid-template-columns:1fr 1fr;
-align-items:center;
-gap:60px;
-margin-bottom:100px;
-}
-
-.why-row.reverse{
-direction:rtl;
-}
-
-.why-row.reverse .why-text{
-direction:ltr;
-}
-
-.circle-group{
-position:relative;
-height:260px;
-}
-
-.circle{
-position:absolute;
-border-radius:50%;
-object-fit:cover;
-border:6px solid white;
-box-shadow:0 8px 25px rgba(0,0,0,0.15);
-}
-
-/* circle sizes */
-
-.circle-big{
-width:200px;
-height:200px;
-}
-
-.circle-medium{
-width:140px;
-height:140px;
-}
-
-.circle-small{
-width:100px;
-height:100px;
-}
-
-/* circle layout */
-
-.why-row .circle-big{
-right:0;
-top:0;
-}
-
-.why-row .circle-medium{
-left:40px;
-top:80px;
-}
-
-.why-row .circle-small{
-left:160px;
-bottom:0;
-}
-
-.why-row.reverse .circle-big{
-left:0;
-top:0;
-}
-
-.why-row.reverse .circle-medium{
-right:40px;
-top:80px;
-}
-
-.why-row.reverse .circle-small{
-right:160px;
-bottom:0;
-}
-
-.why-text h3{
-font-size:1.5rem;
-margin-bottom:10px;
-}
-
-.why-text p{
-color:#666;
-line-height:1.6;
+margin-top:15px;
 }
 
 
 /* =====================================================
-CONTACT SECTION
+EXPLORE AREA
+===================================================== */
+
+.area-links-outside{
+margin-top:25px;
+border-top:1px solid #eee;
+padding-top:20px;
+}
+
+.area-links-outside h3{
+margin-bottom:12px;
+}
+
+.area-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+}
+
+.area-box{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:12px;
+border-radius:10px;
+border:1px solid #eee;
+text-decoration:none;
+font-weight:600;
+color:#333;
+background:#fafafa;
+transition:.25s;
+}
+
+.area-box:hover{
+background:var(--primary);
+color:white;
+border-color:var(--primary);
+transform:translateY(-3px);
+}
+
+
+/* =====================================================
+RESPONSIVE TOUR PAGE
+===================================================== */
+
+@media(max-width:900px){
+
+.tour-wrapper{
+grid-template-columns:1fr;
+}
+
+.booking-card{
+position:relative;
+top:0;
+}
+
+.tour-gallery{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+/* =====================================================
+CONTACT
 ===================================================== */
 
 .contact{
@@ -425,15 +689,9 @@ background:white;
 padding:25px;
 border-radius:14px;
 width:220px;
-text-align:center;
 text-decoration:none;
 color:#333;
-box-shadow:0 6px 20px rgba(0,0,0,0.08);
-transition:.3s;
-}
-
-.social-card:hover{
-transform:translateY(-6px);
+box-shadow:0 6px 20px rgba(0,0,0,.08);
 }
 
 .social-card img{
@@ -451,12 +709,12 @@ background:#ff7c40;
 text-align:center;
 padding:1rem 0;
 color:white;
-margin-top:2rem;
+margin-top:3rem;
 }
 
 
 /* =====================================================
-FLOATING WHATSAPP
+WHATSAPP FLOAT
 ===================================================== */
 
 .floating-wa{
@@ -465,11 +723,11 @@ bottom:20px;
 right:20px;
 background:#25D366;
 color:white;
-padding:14px 20px;
+padding:14px 22px;
 border-radius:30px;
 text-decoration:none;
 font-weight:600;
-box-shadow:0 5px 20px rgba(0,0,0,0.2);
+box-shadow:0 6px 20px rgba(0,0,0,.25);
 }
 
 
@@ -483,17 +741,25 @@ RESPONSIVE
 grid-template-columns:repeat(2,1fr);
 }
 
-.gallery-grid{
-grid-template-columns:repeat(2,1fr);
+.guide-grid{
+grid-template-columns:1fr 1fr;
 }
 
 .trust-grid{
 grid-template-columns:repeat(2,1fr);
 }
 
-.why-row{
-grid-template-columns:1fr;
+.profile-wrapper{
+flex-direction:column;
 text-align:center;
+}
+
+.package-wrapper{
+grid-template-columns:1fr;
+}
+
+.tour-gallery{
+grid-template-columns:1fr 1fr;
 }
 
 }
@@ -503,14 +769,13 @@ text-align:center;
 .menu{
 display:none;
 flex-direction:column;
-background:#fafafa;
 position:absolute;
 top:70px;
-right:0;
-width:200px;
+right:20px;
+background:white;
 padding:1rem;
-border-radius:6px;
-box-shadow:0 4px 12px rgba(0,0,0,0.1);
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
 }
 
 .menu.show{
@@ -525,7 +790,7 @@ display:flex;
 grid-template-columns:1fr;
 }
 
-.gallery-grid{
+.guide-grid{
 grid-template-columns:1fr;
 }
 
@@ -533,24 +798,8 @@ grid-template-columns:1fr;
 grid-template-columns:1fr;
 }
 
-h1{
+.hero h1{
 font-size:2rem;
-}
-
-}
-
-/* MOBILE GALLERY FIX */
-
-@media(max-width:768px){
-
-.gallery-overlay{
-opacity:1;
-padding:12px;
-font-size:.85rem;
-}
-
-.gallery-item img{
-transform:scale(1.05);
 }
 
 }
